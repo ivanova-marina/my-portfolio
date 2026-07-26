@@ -63,12 +63,6 @@ export default function Home() {
               >
                 About
               </a>
-              <a
-                className="rounded-full border border-white/10 px-4 py-2"
-                href="/contact"
-              >
-                Contact
-              </a>
             </nav>
           </div>
         </header>
