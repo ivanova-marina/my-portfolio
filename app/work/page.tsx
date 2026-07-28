@@ -1,3 +1,8 @@
+import { PageIntro } from '@/components/content/PageIntro';
+import { ProjectCard } from '@/components/content/ProjectCard';
+import { SectionIntro } from '@/components/content/SectionIntro';
+import { PageShell } from '@/components/layout/PageShell';
+
 const professionalWork = [
   {
     title: 'International E-commerce Platform',
@@ -59,116 +64,58 @@ function formatProjectStatus(status: string) {
 
 export default function WorkPage() {
   return (
-    <main className='flex-1'>
-      <div className='mx-auto flex w-full max-w-5xl flex-col gap-12 px-6 py-10 sm:px-10 lg:px-16 lg:py-14'>
-        <header className='space-y-4 border-b border-white/10 pb-6'>
-          <p className='text-sm uppercase tracking-[0.3em] text-white/55'>
-            Work
-          </p>
-          <h1 className='text-4xl font-semibold tracking-tight sm:text-5xl'>
-            Professional work and personal projects
-          </h1>
-          <p className='max-w-3xl text-lg leading-8 text-white/70'>
-            I split my work into two parts: professional frontend work and
-            personal projects. My professional experience comes from working in
-            product and consulting environments, while my personal projects give
-            me space to explore ideas more freely through code.
-          </p>
-          <p className='max-w-3xl leading-8 text-white/70'>
-            My professional work and personal projects come from different
-            contexts, but both reflect the same interest: building frontend
-            experiences that are clear, thoughtful, and well-crafted.
-          </p>
-        </header>
+    <PageShell>
+      <PageIntro
+        label='Work'
+        title='Professional work and personal projects'
+        description='I split my work into two parts: professional frontend work and personal projects. My professional experience comes from working in product and consulting environments, while my personal projects give me space to explore ideas more freely through code.'
+        secondaryDescription='My professional work and personal projects come from different contexts, but both reflect the same interest: building frontend experiences that are clear, thoughtful, and well-crafted.'
+      />
 
-        <section className='space-y-8'>
-          <div className='space-y-3'>
-            <p className='text-sm uppercase tracking-[0.3em] text-white/55'>
-              Professional Work
-            </p>
-            <h2 className='text-3xl font-semibold tracking-tight'>
-              Professional frontend experience
-            </h2>
-          </div>
+      <section className='space-y-8'>
+        <SectionIntro
+          label='Professional Work'
+          title='Professional frontend experience'
+        />
 
-          <div className='grid gap-5'>
-            {professionalWork.map((item) => (
-              <article
-                key={item.title}
-                className='rounded-3xl border border-white/10 p-6'
-              >
-                <h3 className='text-2xl font-semibold tracking-tight'>
-                  {item.title}
-                </h3>
-                <p className='mt-3 text-sm uppercase tracking-[0.2em] text-white/45'>
-                  Stack: {item.stack}
-                </p>
-                <div className='mt-4 space-y-4'>
-                  {item.description.map((paragraph) => (
-                    <p key={paragraph} className='leading-8 text-white/70'>
-                      {paragraph}
-                    </p>
-                  ))}
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
+        <div className='grid gap-5'>
+          {professionalWork.map((item) => (
+            <ProjectCard
+              key={item.title}
+              description={item.description}
+              tags={item.stack.split(', ')}
+              title={item.title}
+            />
+          ))}
+        </div>
+      </section>
 
-        <section className='space-y-8 border-t border-white/10 pt-8'>
-          <div className='space-y-3'>
-            <p className='text-sm uppercase tracking-[0.3em] text-white/55'>
-              Personal Projects
-            </p>
-            <h2 className='text-3xl font-semibold tracking-tight'>
-              Ongoing experiments and side projects
-            </h2>
-            <p className='max-w-3xl leading-8 text-white/70'>
-              Alongside my professional work, I also build personal projects in
-              my free time. These projects are a space for experimentation,
-              learning, and exploring ideas that interest me outside of client
-              and company work.
-            </p>
-            <p className='max-w-3xl leading-8 text-white/70'>
-              Some of them are still ongoing, but together they reflect the
-              kinds of interfaces, interactions, and frontend challenges I enjoy
-              working on.
-            </p>
-          </div>
+      <section className='theme-border space-y-8 border-t pt-8'>
+        <SectionIntro
+          label='Personal Projects'
+          title='Ongoing experiments and side projects'
+          description='Alongside my professional work, I also build personal projects in my free time. These projects are a space for experimentation, learning, and exploring ideas that interest me outside of client and company work.'
+          secondaryDescription='Some of them are still ongoing, but together they reflect the kinds of interfaces, interactions, and frontend challenges I enjoy working on.'
+        />
 
-          <div className='grid gap-5 md:grid-cols-3'>
-            {personalProjects.map((item, index) => (
-              <article
-                key={`${item.title}-${index}`}
-                className='rounded-3xl border border-dashed border-white/20 p-6'
-              >
-                <p className='text-sm uppercase tracking-[0.2em] text-white/45'>
-                  {item.url ? 'GitHub' : 'Placeholder'}
-                </p>
-                {item.status ? (
-                  <p className='mt-3 inline-flex w-fit rounded-full border border-white/15 px-3 py-1 text-xs font-medium uppercase tracking-[0.18em] text-white/70'>
-                    {formatProjectStatus(item.status)}
-                  </p>
-                ) : null}
-                <h3 className='mt-3 text-xl font-semibold'>{item.title}</h3>
-                <p className='mt-3 leading-7 text-white/70'>
-                  {item.description}
-                </p>
-                {item.url ? (
-                  <a
-                    className='mt-4 inline-flex text-sm font-medium underline underline-offset-4'
-                    href={item.url}
-                    target='_blank'
-                    rel='noreferrer'
-                  >
-                    View on GitHub
-                  </a>
-                ) : null}
-              </article>
-            ))}
-          </div>
-        </section>
-      </div>
-    </main>
+        <div className='grid gap-5 md:grid-cols-3'>
+          {personalProjects.map((item, index) => (
+            <ProjectCard
+              key={`${item.title}-${index}`}
+              description={item.description}
+              linkHref={item.url}
+              linkLabel={item.url ? 'View on GitHub' : undefined}
+              metaLabel={item.url ? 'GitHub' : 'Placeholder'}
+              size='compact'
+              status={
+                item.status ? formatProjectStatus(item.status) : undefined
+              }
+              title={item.title}
+              variant='dashed'
+            />
+          ))}
+        </div>
+      </section>
+    </PageShell>
   );
 }
