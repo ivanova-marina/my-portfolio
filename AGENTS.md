@@ -62,6 +62,7 @@ Planned but not yet implemented:
 - Follow the style already present in the file you are editing.
 - Prefer descriptive names over short names.
 - Keep components straightforward and readable.
+- Use `PascalCase` for React component file names instead of `kebab-case`.
 - Keep JSX structure clean and section-oriented for content pages.
 - Use Tailwind utility classes directly in components unless reuse clearly justifies extraction.
 - Avoid unnecessary comments. Add comments only when they explain non-obvious intent.
