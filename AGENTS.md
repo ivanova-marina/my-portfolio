@@ -1,4 +1,5 @@
 <!-- BEGIN:nextjs-agent-rules -->
+
 # This is NOT the Next.js you know
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
@@ -43,7 +44,7 @@ Planned but not yet implemented:
   - `app/work/page.tsx`
   - `app/about/page.tsx`
   - `app/art/page.tsx`
-  - `app/contact/page.tsx`
+- Contact content currently lives within `app/about/page.tsx`; there is no separate `app/contact/page.tsx` route.
 - Keep route structure simple unless the user asks for a larger content model or localization architecture.
 
 # Coding Rules
