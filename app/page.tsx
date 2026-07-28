@@ -96,7 +96,7 @@ const links = [
 
 export default function Home() {
   return (
-    <PageShell className='gap-24 py-8 lg:py-14' width='wide'>
+    <PageShell className='gap-24 pb-8 pt-8 lg:pb-14 lg:pt-14' width='wide'>
       <section className='grid gap-8 xl:grid-cols-[minmax(0,1.35fr)_minmax(320px,0.78fr)]'>
         <div className='space-y-8'>
           <p

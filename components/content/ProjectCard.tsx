@@ -27,7 +27,9 @@ export function ProjectCard({
   title,
   variant = 'default',
 }: ProjectCardProps) {
-  const descriptionParagraphs = Array.isArray(description) ? description : [description];
+  const descriptionParagraphs = Array.isArray(description)
+    ? description
+    : [description];
   const titleClassName =
     size === 'compact'
       ? 'mt-3 text-xl font-semibold tracking-[-0.02em]'
@@ -36,7 +38,9 @@ export function ProjectCard({
   return (
     <EditorialCard className={className} variant={variant}>
       {metaLabel ? (
-        <p className={`${labelFont.className} theme-label text-sm uppercase tracking-[0.2em]`}>
+        <p
+          className={`${labelFont.className} theme-label text-sm uppercase tracking-[0.2em]`}
+        >
           {metaLabel}
         </p>
       ) : null}
@@ -51,7 +55,9 @@ export function ProjectCard({
 
       {tags?.length ? (
         <div className='mt-4 space-y-3'>
-          <p className={`${labelFont.className} theme-label text-xs uppercase tracking-[0.2em]`}>
+          <p
+            className={`${labelFont.className} theme-label text-xs uppercase tracking-[0.2em]`}
+          >
             Stack
           </p>
           <TagList items={tags} />

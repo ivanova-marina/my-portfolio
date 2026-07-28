@@ -1,5 +1,3 @@
-import { SiteHeader } from '@/components/site/SiteHeader';
-
 const widthClasses = {
   narrow: 'max-w-4xl',
   standard: 'max-w-5xl',
@@ -18,11 +16,10 @@ export function PageShell({
   width = 'standard',
 }: PageShellProps) {
   return (
-    <main className='theme-page flex-1'>
+    <main className='flex-1'>
       <div
-        className={`mx-auto flex w-full ${widthClasses[width]} flex-col gap-12 px-6 py-10 sm:px-10 lg:px-16 lg:py-14 ${className}`}
+        className={`mx-auto flex w-full ${widthClasses[width]} flex-col gap-12 px-6 pb-10 pt-12 sm:px-10 lg:px-16 lg:pb-14 lg:pt-14 ${className}`}
       >
-        <SiteHeader />
         {children}
       </div>
     </main>

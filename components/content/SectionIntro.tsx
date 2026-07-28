@@ -15,7 +15,9 @@ export function SectionIntro({
 }: SectionIntroProps) {
   return (
     <div className='space-y-3'>
-      <p className={`${labelFont.className} theme-label text-sm uppercase tracking-[0.3em]`}>
+      <p
+        className={`${labelFont.className} theme-label text-sm uppercase tracking-[0.3em]`}
+      >
         {label}
       </p>
       <h2
@@ -23,9 +25,13 @@ export function SectionIntro({
       >
         {title}
       </h2>
-      {description ? <p className='theme-muted max-w-3xl leading-8'>{description}</p> : null}
+      {description ? (
+        <p className='theme-muted max-w-3xl leading-8'>{description}</p>
+      ) : null}
       {secondaryDescription ? (
-        <p className='theme-muted max-w-3xl leading-8'>{secondaryDescription}</p>
+        <p className='theme-muted max-w-3xl leading-8'>
+          {secondaryDescription}
+        </p>
       ) : null}
     </div>
   );

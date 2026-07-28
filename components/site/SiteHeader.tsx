@@ -1,4 +1,7 @@
+'use client';
+
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 import { displayFont, labelFont } from '@/app/fonts';
 import { ThemeToggle } from '@/components/theme/ThemeToggle';
@@ -11,6 +14,8 @@ const navItems = [
 ];
 
 export function SiteHeader() {
+  const pathname = usePathname();
+
   return (
     <header className='theme-border border-b pb-6'>
       <div className='flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between'>
@@ -33,15 +38,23 @@ export function SiteHeader() {
           aria-label='Primary'
           className={`${labelFont.className} flex flex-wrap gap-3 text-xs uppercase tracking-[0.14em]`}
         >
-          {navItems.map((item) => (
-            <Link
-              key={item.href}
-              className='theme-nav-link px-4 py-3'
-              href={item.href}
-            >
-              {item.label}
-            </Link>
-          ))}
+          {navItems.map((item) => {
+            const isActive =
+              pathname === item.href ||
+              (item.href !== '/' && pathname.startsWith(`${item.href}/`));
+
+            return (
+              <Link
+                key={item.href}
+                className={`theme-nav-link px-4 py-3 ${
+                  isActive ? 'theme-nav-link-active' : ''
+                }`}
+                href={item.href}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
           <ThemeToggle className='theme-nav-link px-4 py-3' />
         </nav>
       </div>

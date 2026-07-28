@@ -12,7 +12,9 @@ export function ContactCard({ href, label, value }: ContactCardProps) {
 
   return (
     <EditorialCard>
-      <p className={`${labelFont.className} theme-label text-sm uppercase tracking-[0.2em]`}>
+      <p
+        className={`${labelFont.className} theme-label text-sm uppercase tracking-[0.2em]`}
+      >
         {label}
       </p>
       <a

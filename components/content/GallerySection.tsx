@@ -19,7 +19,11 @@ export function GallerySection({
       <SectionIntro label={label} title={title} />
       <div className='grid gap-5 sm:grid-cols-2 lg:grid-cols-3'>
         {artworks.map((artwork) => (
-          <ArtworkCard key={artwork.src} src={artwork.src} title={artwork.title} />
+          <ArtworkCard
+            key={artwork.src}
+            src={artwork.src}
+            title={artwork.title}
+          />
         ))}
       </div>
     </section>

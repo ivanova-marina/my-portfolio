@@ -16,5 +16,9 @@ export function EditorialCard({
   className = '',
   variant = 'default',
 }: EditorialCardProps) {
-  return <article className={`${variantClasses[variant]} ${className}`}>{children}</article>;
+  return (
+    <article className={`${variantClasses[variant]} ${className}`}>
+      {children}
+    </article>
+  );
 }

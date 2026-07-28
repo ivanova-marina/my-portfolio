@@ -21,7 +21,9 @@ export function ArtworkCard({ src, title }: ArtworkCardProps) {
         />
       </div>
       <div className='theme-border border-t px-4 py-4'>
-        <p className={`${labelFont.className} theme-label text-sm uppercase tracking-[0.2em]`}>
+        <p
+          className={`${labelFont.className} theme-label text-sm uppercase tracking-[0.2em]`}
+        >
           {title}
         </p>
       </div>

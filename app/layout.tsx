@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import { Geist, Geist_Mono } from 'next/font/google';
 
+import { SiteHeader } from '@/components/site/SiteHeader';
 import { ThemeProvider } from '@/components/theme/ThemeProvider';
 
 import './globals.css';
@@ -59,7 +60,14 @@ export default function RootLayout({
         <Script id='theme-init' strategy='beforeInteractive'>
           {themeInitScript}
         </Script>
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider>
+          <div className='theme-page flex min-h-full flex-col'>
+            <div className='mx-auto w-full max-w-7xl px-6 py-10 sm:px-10 lg:px-16 lg:py-14'>
+              <SiteHeader />
+            </div>
+            {children}
+          </div>
+        </ThemeProvider>
       </body>
     </html>
   );
