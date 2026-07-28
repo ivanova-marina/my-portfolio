@@ -24,7 +24,7 @@ const contactItems = [
 
 export default function AboutPage() {
   return (
-    <PageShell width='narrow'>
+    <PageShell width='standard'>
       <PageIntro
         label='About'
         title='A little more about me'

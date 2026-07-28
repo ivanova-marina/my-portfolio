@@ -151,6 +151,11 @@ button {
   background: var(--button-secondary-hover);
 }
 
+.theme-nav-link.theme-nav-link-active,
+.theme-nav-link.theme-nav-link-active:hover {
+  background: var(--button-secondary-hover);
+}
+
 .theme-button-primary {
   background: var(--button-primary-bg);
   color: var(--button-primary-text);
