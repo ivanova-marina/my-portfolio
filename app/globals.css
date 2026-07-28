@@ -1,19 +1,173 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 :root {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+  --page-bg: #f6f2eb;
+  --text-primary: #15202b;
+  --text-muted: #49545e;
+  --label-muted: #55606b;
+  --nav-text: #22303f;
+  --border-soft: rgba(21, 32, 43, 0.14);
+  --border-dashed: rgba(21, 32, 43, 0.18);
+  --surface: rgba(255, 255, 255, 0.82);
+  --surface-strong: #20344f;
+  --surface-strong-text: #f7f4ee;
+  --tag-bg: #fbf9f5;
+  --accent-lime: #d8f06b;
+  --accent-lime-soft: rgba(216, 240, 107, 0.28);
+  --accent-teal: #9ed9d3;
+  --accent-teal-soft: rgba(158, 217, 211, 0.22);
+  --accent-blue: #20344f;
+  --accent-warm: #f28c5b;
+  --button-primary-bg: #15202b;
+  --button-primary-text: #f6f2eb;
+  --button-secondary-bg: rgba(255, 255, 255, 0.82);
+  --button-secondary-text: #22303f;
+  --button-secondary-hover: rgba(216, 240, 107, 0.28);
+  --stat-a-bg: #eef4fb;
+  --stat-b-bg: #f2f8d2;
+  --stat-c-bg: #e8f7f4;
+  --stat-d-bg: #fff0e7;
+  --skill-lime: #fbfcf1;
+  --skill-blue: #f3f7fb;
+  --skill-warm: #fff5ef;
+  --skill-teal: #f2fbfa;
+  --creative-alt: #f2f7fb;
+  --decoration-outline: rgba(21, 32, 43, 0.08);
+  --decoration-square: rgba(255, 255, 255, 0.35);
+  --decoration-lime: rgba(216, 240, 107, 0.22);
+  --decoration-teal: rgba(158, 217, 211, 0.18);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-background: var(--page-bg);
+  --color-foreground: var(--text-primary);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
+html[data-theme='dark'],
+html.dark {
+  --page-bg: #0c1218;
+  --text-primary: #f5f2eb;
+  --text-muted: rgba(255, 255, 255, 0.66);
+  --label-muted: rgba(255, 255, 255, 0.42);
+  --nav-text: rgba(255, 255, 255, 0.84);
+  --border-soft: rgba(255, 255, 255, 0.12);
+  --border-dashed: rgba(255, 255, 255, 0.16);
+  --surface: rgba(255, 255, 255, 0.05);
+  --surface-strong: #f5f2eb;
+  --surface-strong-text: #15202b;
+  --tag-bg: #111a23;
+  --accent-lime: #d8f06b;
+  --accent-lime-soft: rgba(216, 240, 107, 0.16);
+  --accent-teal: #9ed9d3;
+  --accent-teal-soft: rgba(158, 217, 211, 0.14);
+  --accent-blue: #7fd6ff;
+  --accent-warm: #f28c5b;
+  --button-primary-bg: #f5f2eb;
+  --button-primary-text: #0c1218;
+  --button-secondary-bg: rgba(255, 255, 255, 0.06);
+  --button-secondary-text: rgba(255, 255, 255, 0.88);
+  --button-secondary-hover: rgba(216, 240, 107, 0.16);
+  --stat-a-bg: #15202b;
+  --stat-b-bg: #2a311a;
+  --stat-c-bg: #16333a;
+  --stat-d-bg: #3a241b;
+  --skill-lime: #111a23;
+  --skill-blue: #162536;
+  --skill-warm: #1c1714;
+  --skill-teal: #111c1c;
+  --creative-alt: #20344f;
+  --decoration-outline: rgba(255, 255, 255, 0.06);
+  --decoration-square: rgba(255, 255, 255, 0.03);
+  --decoration-lime: rgba(216, 240, 107, 0.12);
+  --decoration-teal: rgba(158, 217, 211, 0.1);
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--page-bg);
+  color: var(--text-primary);
   font-family: Arial, Helvetica, sans-serif;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+html,
+body {
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+a,
+button {
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.theme-page {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+.theme-muted {
+  color: var(--text-muted);
+}
+
+.theme-label {
+  color: var(--label-muted);
+}
+
+.theme-border {
+  border-color: var(--border-soft);
+}
+
+.theme-border-dashed {
+  border-color: var(--border-dashed);
+}
+
+.theme-panel {
+  border-color: var(--border-soft);
+  background: var(--surface);
+}
+
+.theme-panel-strong {
+  border-color: var(--border-soft);
+  background: var(--surface-strong);
+  color: var(--surface-strong-text);
+}
+
+.theme-nav-link {
+  border: 1px solid var(--border-soft);
+  background: var(--surface);
+  color: var(--nav-text);
+}
+
+.theme-nav-link:hover {
+  background: var(--button-secondary-hover);
+}
+
+.theme-button-primary {
+  background: var(--button-primary-bg);
+  color: var(--button-primary-text);
+}
+
+.theme-button-secondary {
+  border: 1px solid var(--border-soft);
+  background: var(--button-secondary-bg);
+  color: var(--button-secondary-text);
+}
+
+.theme-button-secondary:hover {
+  background: var(--button-secondary-hover);
+}
+
+.theme-tag {
+  border: 1px solid var(--border-soft);
+  background: var(--tag-bg);
+  color: var(--nav-text);
 }
