@@ -171,6 +171,48 @@ button {
   background: var(--button-secondary-hover);
 }
 
+.theme-toggle-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  border: 0;
+  background: transparent;
+  color: var(--nav-text);
+}
+
+.theme-toggle-control:hover {
+  color: var(--text-primary);
+}
+
+.theme-toggle-control:focus-visible {
+  outline: 2px solid var(--accent-teal);
+  outline-offset: 2px;
+}
+
+.theme-toggle-indicator {
+  display: inline-flex;
+  width: 2rem;
+  padding: 0.125rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 9999px;
+  background: var(--button-secondary-bg);
+}
+
+.theme-toggle-thumb {
+  height: 0.75rem;
+  width: 0.75rem;
+  border-radius: 9999px;
+  background: var(--accent-blue);
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease;
+}
+
+.theme-toggle-control[aria-pressed='true'] .theme-toggle-thumb {
+  transform: translateX(0.875rem);
+  background: var(--accent-lime);
+}
+
 .theme-tag {
   border: 1px solid var(--border-soft);
   background: var(--tag-bg);
