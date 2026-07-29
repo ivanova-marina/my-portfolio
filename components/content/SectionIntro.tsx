@@ -3,16 +3,10 @@ import { displayFont, labelFont } from '@/app/fonts';
 type SectionIntroProps = {
   description?: React.ReactNode;
   label: string;
-  secondaryDescription?: React.ReactNode;
   title: string;
 };
 
-export function SectionIntro({
-  description,
-  label,
-  secondaryDescription,
-  title,
-}: SectionIntroProps) {
+export function SectionIntro({ description, label, title }: SectionIntroProps) {
   return (
     <div className='space-y-3'>
       <p
@@ -27,11 +21,6 @@ export function SectionIntro({
       </h2>
       {description ? (
         <p className='theme-muted max-w-3xl leading-8'>{description}</p>
-      ) : null}
-      {secondaryDescription ? (
-        <p className='theme-muted max-w-3xl leading-8'>
-          {secondaryDescription}
-        </p>
       ) : null}
     </div>
   );

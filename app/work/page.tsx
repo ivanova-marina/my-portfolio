@@ -14,7 +14,7 @@ const professionalWork = [
   },
   {
     title: 'Design System for an Insurance Company',
-    stack: 'Astro, Storybook',
+    stack: 'TypeScript, React, Astro, Storybook',
     description: [
       'I worked on a design system for an insurance company as part of a website renewal project. My focus was on building a reusable component library and organizing it into a clear, structured catalog that could support consistent implementation across the site.',
       'The system was built with Astro and Storybook, and my work centered on creating components that could be reused in an AI-supported website development workflow. What I found especially interesting about this project was the balance between visual consistency, practical reuse, and thinking about components not just as isolated UI pieces, but as part of a broader system that other people and tools could work with.',
@@ -22,7 +22,7 @@ const professionalWork = [
   },
   {
     title: 'Workplace Community Platform',
-    stack: 'Flutter',
+    stack: 'Flutter, Nest.js',
     description: [
       'I am currently working on a social-network-like platform that is used internally within the company and is also being developed with future client distribution in mind. The product includes profile creation, role and office information, topic-based posting, and other features centered around communication and visibility across an organization.',
       'My current work includes functionality for uploading files to user profiles and topics. The project has also given me experience working in a mixed frontend environment, with Flutter used as part of the frontend stack. Another interesting aspect of this work is the development process itself, which is strongly supported by an AI-assisted environment with agent-based tools for writing code, searching internal documentation, and helping with tasks such as issue creation. I find this especially interesting because it changes not only how features are built, but also how development workflows are structured and supported.',
@@ -68,8 +68,7 @@ export default function WorkPage() {
       <PageIntro
         label='Work'
         title='Professional work and personal projects'
-        description='I split my work into two parts: professional frontend work and personal projects. My professional experience comes from working in product and consulting environments, while my personal projects give me space to explore ideas more freely through code.'
-        secondaryDescription='My professional work and personal projects come from different contexts, but both reflect the same interest: building frontend experiences that are clear, thoughtful, and well-crafted.'
+        description='I split my work into two parts: professional frontend work and personal projects. My professional experience comes from working in product and consulting environments, while my personal projects give me space to explore ideas more freely through code. Even though they come from different contexts, both reflect the same interest: building frontend experiences that are clear, thoughtful, and well-crafted.'
       />
 
       <section className='space-y-8'>
@@ -94,8 +93,7 @@ export default function WorkPage() {
         <SectionIntro
           label='Personal Projects'
           title='Ongoing experiments and side projects'
-          description='Alongside my professional work, I also build personal projects in my free time. These projects are a space for experimentation, learning, and exploring ideas that interest me outside of client and company work.'
-          secondaryDescription='Some of them are still ongoing, but together they reflect the kinds of interfaces, interactions, and frontend challenges I enjoy working on.'
+          description='Alongside my professional work, I also build personal projects in my free time. These projects are a space for experimentation, learning, and exploring ideas that interest me outside of client and company work. Some of them are still ongoing, but together they reflect the kinds of interfaces, interactions, and frontend challenges I enjoy working on.'
         />
 
         <div className='grid gap-5 md:grid-cols-3'>

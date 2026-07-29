@@ -3,16 +3,10 @@ import { displayFont, labelFont } from '@/app/fonts';
 type PageIntroProps = {
   description?: React.ReactNode;
   label: string;
-  secondaryDescription?: React.ReactNode;
   title: string;
 };
 
-export function PageIntro({
-  description,
-  label,
-  secondaryDescription,
-  title,
-}: PageIntroProps) {
+export function PageIntro({ description, label, title }: PageIntroProps) {
   return (
     <header className='theme-border space-y-4 border-b pb-6'>
       <p
@@ -27,11 +21,6 @@ export function PageIntro({
       </h1>
       {description ? (
         <p className='theme-muted max-w-3xl text-lg leading-8'>{description}</p>
-      ) : null}
-      {secondaryDescription ? (
-        <p className='theme-muted max-w-3xl leading-8'>
-          {secondaryDescription}
-        </p>
       ) : null}
     </header>
   );
