@@ -47,7 +47,7 @@ export function GallerySection({
         ))}
       </div>
 
-      {selectedArtwork ? (
+      {selectedArtwork && selectedArtworkIndex !== null ? (
         <ArtworkLightbox
           canGoNext={selectedArtworkIndex < artworks.length - 1}
           canGoPrevious={selectedArtworkIndex > 0}
