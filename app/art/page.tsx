@@ -1,7 +1,6 @@
 import { GallerySection } from '@/components/content/GallerySection';
 import { PageIntro } from '@/components/content/PageIntro';
 import { PageShell } from '@/components/layout/PageShell';
-import { EditorialCard } from '@/components/ui/EditorialCard';
 
 const originalWorks = [
   {
@@ -60,6 +59,7 @@ export default function ArtPage() {
 
       <GallerySection
         artworks={originalWorks}
+        eagerCount={3}
         label='Original Work'
         title='Personal pieces'
       />
@@ -70,25 +70,6 @@ export default function ArtPage() {
         label='Studies'
         title='Practice and observation'
       />
-
-      <EditorialCard variant='dashed'>
-        <p className='theme-label text-sm uppercase tracking-[0.2em]'>
-          Next Steps
-        </p>
-        <ul className='theme-muted mt-4 space-y-3'>
-          <li>
-            Add real titles if you want something more personal than numbered
-            labels.
-          </li>
-          <li>
-            Add captions, dates, or medium details once the gallery grows.
-          </li>
-          <li>
-            Fanart can still be introduced later as a third category if you
-            decide to include it.
-          </li>
-        </ul>
-      </EditorialCard>
     </PageShell>
   );
 }

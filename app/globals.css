@@ -109,6 +109,17 @@ button {
     transform 180ms ease;
 }
 
+a,
+button:not(:disabled),
+[role='button']:not([aria-disabled='true']) {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled='true'] {
+  cursor: not-allowed;
+}
+
 .theme-page {
   background: var(--page-bg);
   color: var(--text-primary);
