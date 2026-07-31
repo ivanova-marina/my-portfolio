@@ -29,9 +29,9 @@ const skillHighlights = [
       'border-t-[6px] border-[var(--border-soft)] border-t-[var(--accent-warm)] bg-[var(--skill-warm)] text-[var(--text-primary)]',
   },
   {
-    title: 'AI-assisted workflows',
+    title: 'Product quality',
     description:
-      'I am interested in how AI-supported development changes implementation, documentation search, and day-to-day engineering work.',
+      'I care about the overall quality of a product and the details that make it feel complete, stable, and thoughtfully put together.',
     cardClass:
       'border-t-[6px] border-[var(--border-soft)] border-t-[var(--accent-teal)] bg-[var(--skill-teal)] text-[var(--text-primary)]',
   },
@@ -43,10 +43,9 @@ const workingAreas = [
   'React',
   'Storybook',
   'Astro',
+  'Tailwind',
   'GraphQL',
   'Flutter',
-  'Design systems',
-  'Product UI',
 ];
 
 const experienceContexts = [
@@ -94,6 +93,8 @@ const links = [
   },
 ];
 
+const homeLinkBase = `${labelFont.className} theme-home-link px-5 py-4 text-xs uppercase tracking-[0.14em]`;
+
 export default function Home() {
   return (
     <PageShell className='gap-24 pb-8 pt-8 lg:pb-14 lg:pt-14' width='wide'>
@@ -113,20 +114,20 @@ export default function Home() {
             </h1>
             <p className='theme-muted max-w-2xl text-lg leading-9'>
               My work sits across product interfaces, design systems, and
-              internal tools. I am especially interested in the small decisions
-              that make products feel clear, dependable, and well-crafted.
+              internal tools. I especially enjoy the implementation details that
+              make a product feel complete, considered, and thoughtfully built.
             </p>
           </div>
 
           <div className='flex flex-wrap gap-4'>
             <Link
-              className={`${labelFont.className} theme-button-primary px-6 py-4 text-xs uppercase tracking-[0.16em] hover:-translate-y-0.5`}
+              className={`${homeLinkBase} theme-home-link-subtle`}
               href='/work'
             >
               Explore my work
             </Link>
             <Link
-              className={`${labelFont.className} theme-button-secondary px-6 py-4 text-xs uppercase tracking-[0.16em] hover:-translate-y-0.5`}
+              className={`${homeLinkBase} theme-home-link-subtle`}
               href='/about'
             >
               Read more about me
@@ -145,7 +146,6 @@ export default function Home() {
               <li>Product-minded frontend implementation</li>
               <li>Design systems and reusable UI patterns</li>
               <li>Interfaces shaped by visual sensitivity</li>
-              <li>Creative practice through personal art</li>
             </ul>
           </EditorialCard>
 
@@ -162,17 +162,17 @@ export default function Home() {
               <p
                 className={`${labelFont.className} text-[0.7rem] uppercase tracking-[0.2em] opacity-60`}
               >
-                Lens
+                Focus
               </p>
-              <p className='mt-4 text-2xl font-semibold'>UI + Art</p>
+              <p className='mt-4 text-2xl font-semibold'>Frontend UI</p>
             </div>
             <div className='bg-[var(--stat-c-bg)] p-5 text-[var(--text-primary)]'>
               <p
                 className={`${labelFont.className} text-[0.7rem] uppercase tracking-[0.2em] opacity-60`}
               >
-                Tools
+                Context
               </p>
-              <p className='mt-4 text-2xl font-semibold'>Code</p>
+              <p className='mt-4 text-2xl font-semibold'>Product + Systems</p>
             </div>
             <div className='bg-[var(--stat-d-bg)] p-5 text-[var(--text-primary)]'>
               <p
@@ -180,7 +180,7 @@ export default function Home() {
               >
                 Approach
               </p>
-              <p className='mt-4 text-2xl font-semibold'>Craft</p>
+              <p className='mt-4 text-2xl font-semibold'>Detail-oriented</p>
             </div>
           </div>
 
@@ -194,7 +194,7 @@ export default function Home() {
               {links.map((link) => (
                 <a
                   key={link.label}
-                  className={`${labelFont.className} theme-nav-link px-4 py-3 text-xs uppercase tracking-[0.12em] hover:bg-[var(--accent-teal-soft)]`}
+                  className={`${homeLinkBase} theme-home-link-subtle`}
                   href={link.href}
                   target='_blank'
                   rel='noreferrer'
@@ -226,7 +226,7 @@ export default function Home() {
               className={`grid gap-4 border-t-[6px] p-6 sm:grid-cols-[auto_1fr] ${highlight.cardClass}`}
             >
               <p
-                className={`${labelFont.className} text-[0.74rem] uppercase tracking-[0.22em] opacity-70`}
+                className={`${labelFont.className} text-[0.74rem] leading-[2.5] uppercase tracking-[0.22em] opacity-70`}
               >
                 0{index + 1}
               </p>
@@ -299,10 +299,10 @@ export default function Home() {
           <SectionIntro
             label='Creative practice'
             title='Art matters here too'
-            description='Drawing is not a separate side note. It shapes how I think about composition, detail, and atmosphere, which naturally feeds back into how I build interfaces.'
+            description='Drawing is a separate part of what I make and the main place where I share my personal creative work. The art page gives that side of my practice its own space.'
           />
           <Link
-            className={`${labelFont.className} inline-flex bg-[var(--accent-teal)] px-5 py-4 text-xs uppercase tracking-[0.16em] text-[var(--text-primary)] hover:-translate-y-0.5`}
+            className={`${homeLinkBase} theme-home-link-subtle`}
             href='/art'
           >
             Visit art page
@@ -351,13 +351,13 @@ export default function Home() {
           </p>
           <div className='flex flex-wrap gap-3'>
             <Link
-              className={`${labelFont.className} theme-button-secondary px-5 py-4 text-xs uppercase tracking-[0.14em]`}
+              className={`${homeLinkBase} theme-home-link-subtle`}
               href='/work'
             >
               Work page
             </Link>
             <Link
-              className={`${labelFont.className} theme-button-secondary px-5 py-4 text-xs uppercase tracking-[0.14em]`}
+              className={`${homeLinkBase} theme-home-link-subtle`}
               href='/about'
             >
               About page
