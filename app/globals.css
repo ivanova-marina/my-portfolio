@@ -40,7 +40,24 @@
 
 @theme inline {
   --color-background: var(--page-bg);
+  --color-border-soft: var(--border-soft);
+  --color-button-secondary-hover: var(--button-secondary-hover);
+  --color-creative-alt: var(--creative-alt);
+  --color-accent-blue: var(--accent-blue);
+  --color-accent-lime: var(--accent-lime);
+  --color-accent-teal: var(--accent-teal);
+  --color-accent-warm: var(--accent-warm);
   --color-foreground: var(--text-primary);
+  --color-overlay: rgba(21, 32, 43, 0.78);
+  --color-skill-blue: var(--skill-blue);
+  --color-skill-lime: var(--skill-lime);
+  --color-skill-teal: var(--skill-teal);
+  --color-skill-warm: var(--skill-warm);
+  --color-stat-a: var(--stat-a-bg);
+  --color-stat-b: var(--stat-b-bg);
+  --color-stat-c: var(--stat-c-bg);
+  --color-stat-d: var(--stat-d-bg);
+  --color-surface: var(--surface);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }

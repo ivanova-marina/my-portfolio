@@ -54,7 +54,7 @@ export function ArtworkLightbox({
     <div
       aria-label={`Artwork preview: ${title}`}
       aria-modal='true'
-      className='fixed inset-0 z-50 flex items-center justify-center bg-[color:rgba(21,32,43,0.78)] px-4 py-6 backdrop-blur-sm'
+      className='bg-overlay fixed inset-0 z-50 flex items-center justify-center px-4 py-6 backdrop-blur-sm'
       onClick={(event) => {
         if (event.target === event.currentTarget) {
           onClose();
@@ -66,7 +66,7 @@ export function ArtworkLightbox({
         <button
           type='button'
           aria-label='Close artwork preview'
-          className='ml-auto inline-flex h-11 w-11 items-center justify-center border border-[var(--border-soft)] bg-[var(--surface)] text-[var(--text-primary)] hover:bg-[var(--button-secondary-hover)]'
+          className='ml-auto inline-flex h-11 w-11 items-center justify-center border border-border-soft bg-surface text-foreground hover:bg-button-secondary-hover'
           onClick={onClose}
         >
           <CloseIcon className='h-[18px] w-[18px]' />
@@ -91,7 +91,7 @@ export function ArtworkLightbox({
             <button
               type='button'
               aria-label='Previous artwork'
-              className='inline-flex h-11 min-w-11 items-center justify-center border border-[var(--border-soft)] bg-[var(--surface)] px-4 text-2xl leading-none text-[var(--text-primary)] hover:bg-[var(--button-secondary-hover)] disabled:opacity-35'
+              className='inline-flex h-11 min-w-11 items-center justify-center border border-border-soft bg-surface px-4 text-2xl leading-none text-foreground hover:bg-button-secondary-hover disabled:opacity-35'
               disabled={!canGoPrevious}
               onClick={onPrevious}
             >
@@ -105,7 +105,7 @@ export function ArtworkLightbox({
             <button
               type='button'
               aria-label='Next artwork'
-              className='inline-flex h-11 min-w-11 items-center justify-center border border-[var(--border-soft)] bg-[var(--surface)] px-4 text-2xl leading-none text-[var(--text-primary)] hover:bg-[var(--button-secondary-hover)] disabled:opacity-35'
+              className='inline-flex h-11 min-w-11 items-center justify-center border border-border-soft bg-surface px-4 text-2xl leading-none text-foreground hover:bg-button-secondary-hover disabled:opacity-35'
               disabled={!canGoNext}
               onClick={onNext}
             >

@@ -12,28 +12,28 @@ const skillHighlights = [
     description:
       'I enjoy turning product and visual ideas into interfaces that feel clear, stable, and considered in the details.',
     cardClass:
-      'border-t-[6px] border-[var(--border-soft)] border-t-[var(--accent-lime)] bg-[var(--skill-lime)] text-[var(--text-primary)]',
+      'border-t-[6px] border-border-soft border-t-accent-lime bg-skill-lime text-foreground',
   },
   {
     title: 'Design systems',
     description:
       'I like working with reusable components, structured patterns, and the kinds of decisions that make interfaces easier to scale.',
     cardClass:
-      'border-t-[6px] border-[var(--border-soft)] border-t-[var(--accent-blue)] bg-[var(--skill-blue)] text-[var(--text-primary)]',
+      'border-t-[6px] border-border-soft border-t-accent-blue bg-skill-blue text-foreground',
   },
   {
     title: 'Product thinking',
     description:
       'I care about how people move through a product, especially around flows where clarity and trust matter.',
     cardClass:
-      'border-t-[6px] border-[var(--border-soft)] border-t-[var(--accent-warm)] bg-[var(--skill-warm)] text-[var(--text-primary)]',
+      'border-t-[6px] border-border-soft border-t-accent-warm bg-skill-warm text-foreground',
   },
   {
     title: 'Product quality',
     description:
       'I care about the overall quality of a product and the details that make it feel complete, stable, and thoughtfully put together.',
     cardClass:
-      'border-t-[6px] border-[var(--border-soft)] border-t-[var(--accent-teal)] bg-[var(--skill-teal)] text-[var(--text-primary)]',
+      'border-t-[6px] border-border-soft border-t-accent-teal bg-skill-teal text-foreground',
   },
 ];
 
@@ -53,19 +53,19 @@ const experienceContexts = [
     title: 'Digital commerce',
     description:
       'Account, payment, and purchase-related flows where usability and trust are especially important.',
-    accentClass: 'border-l-[var(--accent-lime)]',
+    accentClass: 'border-l-accent-lime',
   },
   {
     title: 'Systemized UI work',
     description:
       'Reusable component libraries and structured interface foundations designed for consistency and long-term use.',
-    accentClass: 'border-l-[var(--accent-blue)]',
+    accentClass: 'border-l-accent-blue',
   },
   {
     title: 'Internal platforms',
     description:
       'Practical tools that support communication, visibility, and day-to-day workflows inside organizations.',
-    accentClass: 'border-l-[var(--accent-warm)]',
+    accentClass: 'border-l-accent-warm',
   },
 ];
 
@@ -101,7 +101,7 @@ export default function Home() {
       <section className='grid gap-8 xl:grid-cols-[minmax(0,1.35fr)_minmax(320px,0.78fr)]'>
         <div className='space-y-8'>
           <p
-            className={`${labelFont.className} text-xs uppercase tracking-[0.3em] text-[var(--accent-blue)]`}
+            className={`${labelFont.className} text-accent-blue text-xs uppercase tracking-[0.3em]`}
           >
             Frontend developer based in Japan
           </p>
@@ -149,8 +149,8 @@ export default function Home() {
             </ul>
           </EditorialCard>
 
-          <div className='grid grid-cols-2 gap-px overflow-hidden border border-[var(--border-soft)] bg-[var(--border-soft)]'>
-            <div className='bg-[var(--stat-a-bg)] p-5 text-[var(--text-primary)]'>
+          <div className='grid grid-cols-2 gap-px overflow-hidden border border-border-soft bg-border-soft'>
+            <div className='bg-stat-a p-5 text-foreground'>
               <p
                 className={`${labelFont.className} text-[0.7rem] uppercase tracking-[0.2em] opacity-60`}
               >
@@ -158,7 +158,7 @@ export default function Home() {
               </p>
               <p className='mt-4 text-2xl font-semibold'>Japan</p>
             </div>
-            <div className='bg-[var(--stat-b-bg)] p-5 text-[var(--text-primary)]'>
+            <div className='bg-stat-b p-5 text-foreground'>
               <p
                 className={`${labelFont.className} text-[0.7rem] uppercase tracking-[0.2em] opacity-60`}
               >
@@ -166,7 +166,7 @@ export default function Home() {
               </p>
               <p className='mt-4 text-2xl font-semibold'>Frontend UI</p>
             </div>
-            <div className='bg-[var(--stat-c-bg)] p-5 text-[var(--text-primary)]'>
+            <div className='bg-stat-c p-5 text-foreground'>
               <p
                 className={`${labelFont.className} text-[0.7rem] uppercase tracking-[0.2em] opacity-60`}
               >
@@ -174,7 +174,7 @@ export default function Home() {
               </p>
               <p className='mt-4 text-2xl font-semibold'>Product + Systems</p>
             </div>
-            <div className='bg-[var(--stat-d-bg)] p-5 text-[var(--text-primary)]'>
+            <div className='bg-stat-d p-5 text-foreground'>
               <p
                 className={`${labelFont.className} text-[0.7rem] uppercase tracking-[0.2em] opacity-60`}
               >
@@ -316,7 +316,7 @@ export default function Home() {
               className={
                 index === 0
                   ? ''
-                  : 'border-[var(--border-soft)] bg-[var(--creative-alt)] text-[var(--text-primary)]'
+                  : 'border-border-soft bg-creative-alt text-foreground'
               }
             >
               <p
