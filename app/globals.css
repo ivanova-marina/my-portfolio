@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 :root {
-  --page-bg: #f6f2eb;
+  --page-bg: #f2f5f7;
   --text-primary: #15202b;
   --text-muted: #49545e;
   --label-muted: #55606b;
